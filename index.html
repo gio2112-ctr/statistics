@@ -292,10 +292,10 @@ Interactive experiments on the Anscombe datasets, simulated data and custom inpu
             class="accordion-collapse collapse"
             data-bs-parent="#accordionExample">
             <div class="accordion-body">
-      The page defines covariance and Pearson's r, then derives the least-squares line of y on x (b = S_xy/S_xx, a = ȳ − b·x̄) and the line of x on y (b′ = S_xy/S_yy).<br/>
-It shows that b·b′ = r², so |r| is the geometric mean of the two regression coefficients.<br/>
-It then proves that independence implies uncorrelation through the factorisation E[XY] = E[X]E[Y], and shows with Y = X² that the converse fails.<br/>
-Interactive experiments on the Anscombe datasets, simulated data and custom input compute both lines and verify the relation, and a simulation compares independent, uncorrelated-but-dependent and correlated pairs.
+     Exercise 1 simulates a Poisson process with rate λ by adding i.i.d. exponential gaps up to a horizon T. It compares the empirical interarrival times with Exp(λ), the arrival times with the uniform and Gamma(k, λ) laws, and the window counts with Poisson(λw), using KS and chi-square tests.<br/>
+It also proves the four theoretical results: interarrival times are i.i.d. Exp(λ), S_n is Erlang/Gamma(n, λ), N(t) is Poisson(λt), and given N(T) = n the arrivals are uniform order statistics.<br/>
+Exercise 2 repeats the regression with a parabola y = a + bx + cx², solved through the normal equations as a linear least-squares problem, and compares it with the straight line on Anscombe data or any custom dataset.<br/>
+It discusses R² = 1 − SSE/SST = r(y, ŷ)², shows that R² of the parabola is never lower than that of the line, and proves that it equals the squared Pearson r only when c = 0 (zero partial correlation of y and x² given x).
                <br/><br/>
               <a href="hw/homework9.html" class="link-secondary link-opacity-75">Go to the HW9 →</a>
             </div>
