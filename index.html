@@ -321,10 +321,9 @@ It discusses R² = 1 − SSE/SST = r(y, ŷ)², shows that R² of the parabola is
             class="accordion-collapse collapse"
             data-bs-parent="#accordionExample">
             <div class="accordion-body">
-     Exercise 1 simulates a Poisson process with rate λ by adding i.i.d. exponential gaps up to a horizon T. It compares the empirical interarrival times with Exp(λ), the arrival times with the uniform and Gamma(k, λ) laws, and the window counts with Poisson(λw), using KS and chi-square tests.<br/>
-It also proves the four theoretical results: interarrival times are i.i.d. Exp(λ), S_n is Erlang/Gamma(n, λ), N(t) is Poisson(λt), and given N(T) = n the arrivals are uniform order statistics.<br/>
-Exercise 2 repeats the regression with a parabola y = a + bx + cx², solved through the normal equations as a linear least-squares problem, and compares it with the straight line on Anscombe data or any custom dataset.<br/>
-It discusses R² = 1 − SSE/SST = r(y, ŷ)², shows that R² of the parabola is never lower than that of the line, and proves that it equals the squared Pearson r only when c = 0 (zero partial correlation of y and x² given x).
+     Exercise 1 modifies the previous simulation to generate Geometric Brownian Motion (dS = μS dt + σS dW, log-normal, multiplicative noise) and a mean-reverting Ornstein–Uhlenbeck process (dX = θ(m − X) dt + σ dW, Gaussian, bounded variance), both with exact discretisation and the same random noise. It compares their trajectories, moments and estimated parameters against theory.<br/>
+Exercise 2 shows that the Multinomial distribution converges to independent Poisson(λ_i) variables as n → ∞ with n·p_i = λ_i fixed, by taking the limit of the probability mass function. It also measures the distance from the limit (order 1/n) and the vanishing correlation between classes.<br/>
+Exercise 3 proves Markov's inequality P(X ≥ a) ≤ E[X]/a for discrete and continuous variables, and Chebyshev's inequality P(|X − μ| ≥ kσ) ≤ 1/k² by applying Markov to (X − μ)². It shows when the bounds are tight and how loose they are on common distributions.
                <br/><br/>
               <a href="hw/homework10.html" class="link-secondary link-opacity-75">Go to the HW10 →</a>
             </div>
